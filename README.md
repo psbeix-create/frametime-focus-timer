@@ -1,11 +1,32 @@
-<div align="center">
+# 프레임타임 | 작업 집중 타이머
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Blender 3D 작업이나 디자인 작업 시 집중 리듬을 유지하기 위한 25분 집중 / 5분 휴식 웹 타이머입니다.  
+서버, 외부 API, 로그인 없이 브라우저 클라이언트만으로 동작합니다.
 
-  <h1>Built with AI Studio</h2>
+## 주요 기능
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **모드 전환**: `25분 집중`과 `5분 휴식` 모드를 즉시 전환합니다.
+- **타이머 제어**: `시작`, `일시정지`, `초기화`를 지원합니다.
+- **실제 시각 기준 계산**: 브라우저 탭이 백그라운드로 이동하더라도 목표 종료 시각(`Date.now()`) 기준으로 남은 시간을 정확히 계산합니다.
+- **수동 다음 세션 선택**: 세션 완료 후 자동으로 다음 타이머를 시작하지 않고, 버튼으로 다음 집중 또는 휴식을 선택합니다.
+- **오늘 완료 횟수 저장**: 완료한 25분 집중 세션의 오늘 횟수를 날짜 기준으로 `localStorage`에 저장합니다.
+- **접근성 및 반응형 UI**: 큰 숫자 원형 진행 표시, 짙은 네이비 배경과 파랑·보라 포인트, 선명한 키보드 포커스, 360px 모바일 무스크롤 레이아웃을 지원합니다.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 실행 및 빌드
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+프로덕션 빌드:
+
+```bash
+npm run build
+```
+
+빌드 결과물은 `dist` 폴더에 생성됩니다.
+
+## Netlify 배포
+
+GitHub 저장소를 Netlify에 연결하면 루트의 `netlify.toml` 설정에 따라 `npm run build`를 실행하고 `dist` 디렉터리를 배포합니다.

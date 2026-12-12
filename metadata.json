@@ -1,0 +1,6 @@
+{
+  "name": "프레임타임 | 작업 집중 타이머",
+  "description": "Blender와 디자인 작업을 위한 25분 집중 및 5분 휴식 타이머 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
